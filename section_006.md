@@ -9,7 +9,7 @@ Het volledige wijzigingsproces doorloopt de fasen Inhoud, Toetsing, Besluitvormi
 <figcaption>Fasen wijzigingsproces</figcaption></figure>
 
 <b>Inhoud</b>
-In de fase Inhoud wordt voor ieder wijzigingsverzoek bepaald of deze wordt opgenomen in de nieuwe versie van de architectuur of niet. Wijzigingsverzoeken zijn inzichtelijk via de publieke NLDT werkomgeving op GitHub. Voor wijzigingsverzoeken die worden meegenomen in de nieuwe versie van de architectuur, wordt de impact beschreven. Dit gebeurt in samenwerking met expert- en gebruikersgroepen, softwareleveranciers en de beheerder. Afhankelijk van de omvang van de wijziging ten opzichte van de voorgaande versie is de groep van te raadplegen experts evenredig groter of kleiner.
+In de fase Inhoud wordt voor ieder wijzigingsverzoek door het beheerteam bepaald of deze wordt opgenomen in de nieuwe versie van de architectuur of niet. Wijzigingsverzoeken zijn inzichtelijk via de publieke NLDT werkomgeving op GitHub. Voor wijzigingsverzoeken die worden meegenomen in de nieuwe versie van de architectuur, wordt de impact beschreven. Dit gebeurt in samenwerking met expert- en gebruikersgroepen en softwareleveranciers. Afhankelijk van de omvang van de wijziging ten opzichte van de voorgaande versie is de groep van te raadplegen experts evenredig groter of kleiner.
 <br/>
 <br/>
 <b>Toetsing</b>
@@ -17,7 +17,7 @@ De fase Toetsing vormt een brug tussen de inhoud, besluitvorming en de implement
 <br/>
 <br/>
 <b>Besluitvorming</b>
-Het wijzigingsvoorstel wordt inclusief de consulatie reacties voorgelegd aan de NLDT Expertgroep. Zij voorziet het wijzigingsvoorstel van advies. De NLDT Stuurgroep of het GI-Beraad besluit, afhankelijk van het type wijziging (X, Y of Z, zie paragraaf 2.2), over de voorgestelde wijziging.
+Het wijzigingsvoorstel wordt inclusief de consultatie reacties voorgelegd aan de NLDT Expertgroep, voor X- en Y-wijzigingen. Zij voorziet het wijzigingsvoorstel van advies. De NLDT Stuurgroep geeft, afhankelijk van het type wijziging (X, Y of Z, zie paragraaf 2.2), advies over de voorgestelde wijziging. X- en Y-wijzigingen worden door de directeur Ruimtelijke Informatie van het ministerie BZK/VRO vastgesteld.
 <br/>
 <br/>
 <b>Implementatie</b>

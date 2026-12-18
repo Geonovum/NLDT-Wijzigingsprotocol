@@ -32,5 +32,10 @@ Dit document wordt bijgewerkt op basis van ontwikkelingen rond het beheer van de
 <td class='left'><p id='633F0866'>Ter Vaststelling</p></td>
 <td class='left'><p id='0432008G'></p>opmerkingen verwerkt nav overleg met opdrachtgever</td>
 </tr>
+<tr><td class='left'><p id='43D756C9'>0.9.6</p></td>
+<td class='left'><p id='3726B6D8'>18 December 2026</p></td>
+<td class='left'><p id='633F0876'>Ter Vaststelling</p></td>
+<td class='left'><p id='0432009G'></p>Feedback BZK/VRO verwerkt</td>
+</tr>
 </tbody>
 </table>

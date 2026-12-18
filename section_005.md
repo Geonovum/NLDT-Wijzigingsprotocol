@@ -42,14 +42,14 @@ De start van het proces is voor alle varianten hetzelfde. Op de [github reposit
 
 
 <b>Proces voor X wijzigingen</b>
-X wijzigingen vergen volledige afstemming en het doorlopen van alle in paragraaf 5.1 beschreven fasen: Inhoud, Toetsing, Besluitvorming en Implementatie. Voor de inhoudelijke fase wordt een werkgroep gestart met daarin deskundigen (experts). Het resultaat van de werkgroep is een wijzigingsvoorstel dat in de NLDT expertgroep en in het overleg van de <b>NLDT Stuurgroep</b> met externe stakeholders wordt besproken. X wijzigingen worden altijd voorgelegd aan het <b>GI-Beraad</b>, die stelt een nieuwe versie van de NLDT Architectuur vast.
+X wijzigingen vergen volledige afstemming en het doorlopen van alle in paragraaf 5.1 beschreven fasen: Inhoud, Toetsing, Besluitvorming en Implementatie. Voor de inhoudelijke fase wordt een werkgroep gestart met daarin deskundigen (experts). Het resultaat van de werkgroep is een wijzigingsvoorstel dat in de NLDT expertgroep wordt besproken. X wijzigingen worden altijd voorgelegd voor advies aan de <b>NLDT Stuurgroep</b>. Het ministerie van BZK/VRO (de opdrachtgever) directeur Ruimtelijke Informatie stelt een nieuwe versie van de NLDT Architectuur vast horende het advies.
 
 <b>Proces voor Y wijzigingen</b>
-Y wijzigingen vergen volledige afstemming en het doorlopen van alle in paragraaf 5.1 beschreven fasen: Inhoud, Toetsing, Besluitvorming en Implementatie. De inhoudelijke fase wordt door het NLDT beheerteam voorbereid. Het resultaat is een wijzigingsvoorstel dat in de NLDT expertgroep wordt besproken. Y wijzigingen worden voorgelegd aan de <b>NLDT Stuurgroep</b>, die stelt een nieuwe versie van de NLDT Architectuur vast.
+Y wijzigingen vergen volledige afstemming en het doorlopen van alle in paragraaf 5.1 beschreven fasen: Inhoud, Toetsing, Besluitvorming en Implementatie. De inhoudelijke fase wordt door het NLDT beheerteam voorbereid. Het resultaat is een wijzigingsvoorstel dat in de NLDT expertgroep wordt besproken. Het ministerie van BZK/VRO (de opdrachtgever) directeur Ruimtelijke Informatie stelt een nieuwe versie van de NLDT Architectuur vast met inachtneming van hetgeen is besproken in de NLDT expertgroep.
 
 
 <b>Proces voor Z wijzigingen</b>
-In overleg met het NLDT beheerteam worden Z wijzigingen in de volgende release opgenomen. De inhoudelijke fase wordt door het beheerteam van de architectuur uitgevoerd. Besluitvorming vindt plaats in afstemming met de opdrachtgever. Implementatie vindt plaats door het publiceren van de wijziging op de Geonovum website.
+In overleg met het NLDT beheerteam worden Z wijzigingen in de volgende release opgenomen. De inhoudelijke fase wordt door het beheerteam van de architectuur uitgevoerd en besloten. Implementatie vindt plaats door het publiceren van de wijziging op de Geonovum website.
 
 ## Betrokkenen {#40EBAE8E}
 De volgende betrokkenen spelen een rol in het wijzigingsproces van de NLDT Referentie Architectuur:
@@ -62,17 +62,14 @@ De volgende betrokkenen spelen een rol in het wijzigingsproces van de NLDT Refer
 </tr>
 </thead>
 <tbody><tr><td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '><p id='79779D62'>Opdrachtgever (eigenaar) van de NLDT Referentie Architectuur</span></td>
-<td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '><p id='7CDDA5B2'>Ministerie van BZK. VRO - RI</td>
-</tr>
-<tr><td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '><p id='20E94293'>GI-Beraad</span></td>
-<td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '><p id='2FABC3CA'>Het GI-beraad doet aanbevelingen aan de minister van Binnenlandse Zaken, overige ministers en overheidsorganen over de strategische onderwerpen op het gebied van de geo-informatie in de publieke sector in Nederland. Het GI-beraad bestaat uit vertegenwoordigers van de verschillende gebruikersgroepen uit de publieke sector, zowel van het Rijk, de provincies, gemeenten en waterschappen. Het GI-Beraad stelt een X versie van de NLDT Architectuur vast.</span></td>
+<td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '><p id='7CDDA5B2'>Ministerie van BZK. VRO - RI. Directeur Ruimtelijke Informatie.</td>
 </tr>
 <tr><td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '><p id='19CAFEC7'>NLDT Stuurgroep</span></td>
-<td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '><p id='1B9CE459'>De NLDT heeft een interbestuurlijke stuurgroep die optreedt als adviesgremium. Deze geeft een advies aan het GI-Beraad over het vaststellen van X versies van de architectuur en stelt Y versies van de architectuur vast.</span></td>
+<td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '><p id='1B9CE459'>De NLDT heeft een interbestuurlijke stuurgroep die optreedt als adviesgremium. Deze geeft bestuurlijk en strategisch advies, in ieder geval bij X-wijzigingen.</span></td>
 </tr>
 <tr><td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '><p id='7193A7AF'>NLDT expertgroep</span></td>
 
-<td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '><p id='4894E108'>De expertgroep bestaat uit inhoudelijk deskundigen uit (minimaal) de organisaties die in de NLDT Stuurgroep vertegenwoordigd zijn en bespreekt wijzigingen en adviseert het beheerteam.</span></td>
+<td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '><p id='4894E108'>De expertgroep bestaat uit inhoudelijk deskundigen uit (minimaal) de organisaties die in de NLDT Stuurgroep vertegenwoordigd zijn en bespreekt structureel inhoudelijk de wijzigingen van in ieder geval X- en Y-wijzigingen en adviseert het beheerteam.</span></td>
 </tr>
 <tr><td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '>NLDT beheerteam</td>
 <td style='border-top: 0.75pt solid #DDDDDD; border-left: 0pt none #000000; border-bottom: 0pt none #000000; border-right: 0pt none #000000; '>Het beheerteam bestaat uit leden van het NLDT programmateam. Dit team voert de reguliere beheertaken uit en bereidt wijzigingsvoorstellen voor.</td>
